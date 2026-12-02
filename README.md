@@ -40,6 +40,6 @@ automated testing and review · reproducible research · developer tooling
 ### A note on how these projects are made
 
 My public projects are built through AI-assisted engineering. I set the
-direction, requirements and constraints and review the results; AI coding
-agents write much of the implementation. Each repository says exactly how it
-was made.
+direction, requirements and constraints and decide what gets published; AI
+coding agents write much of the implementation. Each repository says exactly
+how it was made, including what I have and have not reviewed myself.
