@@ -19,6 +19,7 @@ evidence a person can check before anything ships.
 | Project | What it is |
 |---|---|
 | [agentic-engineering](https://github.com/orbitworksstudio-alanchu/agentic-engineering) | A contract-driven verification harness for agent-assisted changes, plus an `AGENTS.md` covering fourteen engineering principles. Dependency-free Python, a reproducible six-scenario demo, CI. |
+| [agent-handoff](https://github.com/orbitworksstudio-alanchu/agent-handoff) | Verifiable checkpoints for handing work between coding sessions: verification recorded by running checks, content-addressed records, and drift detection when work resumes. |
 
 ### How I work
 
